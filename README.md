@@ -1,4 +1,4 @@
-# Daymark — Timezone-Correct Habit Tracker
+# Daymark : Timezone-Correct Habit Tracker
 
 Daymark is a full-stack habit tracker built around one rule: a streak belongs to the user's local calendar, not to elapsed hours or the server's UTC date. Users can register, create habits, check in once per local day, backfill missed dates, inspect paginated history, and change their timezone without rewriting history.
 
